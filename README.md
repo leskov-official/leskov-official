@@ -5,15 +5,19 @@
   <p><a href="https://lesv.online/#music"><strong>Listen</strong></a> &nbsp; / &nbsp; <a href="https://lesv.online/pulse.php">Pulse</a> &nbsp; / &nbsp; <a href="https://lesv.online/#gallery">Gallery</a> &nbsp; / &nbsp; <a href="https://lesv.online/#news">News</a> &nbsp; / &nbsp; <a href="https://lesv.online/install.php">Android</a></p>
 </div>
 
-<a href="https://lesv.online/"><img width="32%" src="https://lesv.online/uploads/20261210082630-EN-dd3f48.png" alt="LESKOV"></a> <a href="https://lesv.online/#people"><img width="32%" src="https://lesv.online/uploads/20261210082630-EN1-6fcb59.png" alt="Dialogues and Secret Chats"></a> <a href="https://lesv.online/#music"><img width="32%" src="https://lesv.online/uploads/20261210082629-EN2-6279bd.png" alt="Your music, your rules"></a>
+<a href="https://lesv.online/"><img width="32%" src="https://raw.githubusercontent.com/leskov-official/leskov-official/main/platform.svg" alt="LESKOV"></a> <a href="https://lesv.online/#people"><img width="32%" src="https://raw.githubusercontent.com/leskov-official/leskov-official/main/chats.svg" alt="Dialogues and Secret Chats"></a> <a href="https://lesv.online/#music"><img width="32%" src="https://raw.githubusercontent.com/leskov-official/leskov-official/main/music.svg" alt="Your music, your rules"></a>
 
 I’m Igor. I make music and build [LESKOV](https://lesv.online/), the home of my songs, stage photos and the community around them. My [story](https://lesv.online/#biography) takes you from the stage at Kohtla-Järve City Day in 2018 to a KinoFF documentary in 2023.
 
 ## Featured tracks
 
-<a href="https://lesv.online/#featured"><img width="32%" src="https://lesv.online/images/optimized/3ae56551561425faff74730e.webp" alt="Любовь"></a> <a href="https://lesv.online/#featured"><img width="32%" src="https://lesv.online/images/optimized/6da5ee1f8698e27764d68b8f.webp" alt="Прости"></a> <a href="https://lesv.online/#featured"><img width="32%" src="https://lesv.online/images/optimized/9f8df3f81a20358d0e90b711.webp" alt="Твой цветок это розы"></a>
-
-<p align="center"><strong>Любовь &nbsp; · &nbsp; Прости &nbsp; · &nbsp; Твой цветок это розы</strong></p>
+<table>
+<tr>
+  <td align="center" valign="top" width="33%"><a href="https://lesv.online/#featured"><img width="100%" src="https://raw.githubusercontent.com/leskov-official/leskov-official/main/love.svg" alt="Любовь"></a><br><strong>Любовь</strong></td>
+  <td align="center" valign="top" width="33%"><a href="https://lesv.online/#featured"><img width="100%" src="https://raw.githubusercontent.com/leskov-official/leskov-official/main/forgive.svg" alt="Прости"></a><br><strong>Прости</strong></td>
+  <td align="center" valign="top" width="33%"><a href="https://lesv.online/#featured"><img width="100%" src="https://raw.githubusercontent.com/leskov-official/leskov-official/main/roses.svg" alt="Твой цветок это розы"></a><br><strong>Твой цветок это розы</strong></td>
+</tr>
+</table>
 
 [Apple Music](https://music.apple.com/ee/artist/igor-leskov/1499182530) &nbsp; / &nbsp; [Spotify](https://open.spotify.com/artist/6qrNmKP6uxLt9IH6cuPBic) &nbsp; / &nbsp; [Deezer](https://deezer.com/de/artist/64176502)
 
