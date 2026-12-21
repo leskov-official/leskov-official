@@ -1,31 +1,33 @@
 <div align="center">
-  <a href="https://lesv.online/"><img src="https://avatars.githubusercontent.com/u/217816032?v=4" width="96" alt="LESKOV emblem"></a>
-  <h1>LESKOV</h1>
-  <p><strong>Igor Leskov &nbsp; / &nbsp; Artist &amp; developer &nbsp; / &nbsp; Estonia</strong></p>
-  <p><a href="https://lesv.online/"><strong>Explore LESKOV</strong></a> &nbsp; · &nbsp; <a href="https://lesv.online/install.php">Get the Android app</a> &nbsp; · &nbsp; <a href="https://github.com/leskov-official/leskov-android">Source code</a></p>
+  <a href="https://lesv.online/"><img src="https://avatars.githubusercontent.com/u/217816032?v=4" width="72" alt="LESKOV emblem"></a>
+  <h1>L E S K O V</h1>
+  <p><strong>Igor Leskov &nbsp; · &nbsp; Artist &amp; developer &nbsp; · &nbsp; Kohtla-Järve, Estonia</strong></p>
+  <p><a href="https://lesv.online/#music"><strong>Listen</strong></a> &nbsp; / &nbsp; <a href="https://lesv.online/pulse.php">Pulse</a> &nbsp; / &nbsp; <a href="https://lesv.online/#gallery">Gallery</a> &nbsp; / &nbsp; <a href="https://lesv.online/#news">News</a> &nbsp; / &nbsp; <a href="https://lesv.online/install.php">Android</a></p>
 </div>
 
-## Music
+<a href="https://lesv.online/"><img width="32%" src="https://lesv.online/uploads/20261210082630-EN-dd3f48.png" alt="LESKOV"></a> <a href="https://lesv.online/#people"><img width="32%" src="https://lesv.online/uploads/20261210082630-EN1-6fcb59.png" alt="Dialogues and Secret Chats"></a> <a href="https://lesv.online/#music"><img width="32%" src="https://lesv.online/uploads/20261210082629-EN2-6279bd.png" alt="Your music, your rules"></a>
 
-I’m Igor. I make music and build [LESKOV](https://lesv.online/), a place where a listener can go from hearing a track to following the artist and joining the conversation.
+I’m Igor. I make music and build [LESKOV](https://lesv.online/), the home of my songs, stage photos and the community around them. My [story](https://lesv.online/#biography) takes you from the stage at Kohtla-Järve City Day in 2018 to a KinoFF documentary in 2023.
 
-**Listen to my music** &nbsp; [Apple Music](https://music.apple.com/ee/artist/igor-leskov/1499182530) &nbsp; / &nbsp; [Spotify](https://open.spotify.com/artist/6qrNmKP6uxLt9IH6cuPBic) &nbsp; / &nbsp; [Deezer](https://deezer.com/de/artist/64176502)
+## Featured tracks
+
+<a href="https://lesv.online/#featured"><img width="32%" src="https://lesv.online/images/optimized/3ae56551561425faff74730e.webp" alt="Любовь"></a> <a href="https://lesv.online/#featured"><img width="32%" src="https://lesv.online/images/optimized/6da5ee1f8698e27764d68b8f.webp" alt="Прости"></a> <a href="https://lesv.online/#featured"><img width="32%" src="https://lesv.online/images/optimized/9f8df3f81a20358d0e90b711.webp" alt="Твой цветок это розы"></a>
+
+<p align="center"><strong>Любовь &nbsp; · &nbsp; Прости &nbsp; · &nbsp; Твой цветок это розы</strong></p>
+
+[Apple Music](https://music.apple.com/ee/artist/igor-leskov/1499182530) &nbsp; / &nbsp; [Spotify](https://open.spotify.com/artist/6qrNmKP6uxLt9IH6cuPBic) &nbsp; / &nbsp; [Deezer](https://deezer.com/de/artist/64176502)
 
 ## Inside LESKOV
 
-| Feature | On the platform |
-| :--- | :--- |
-| **Artists** | Share music, photos and posts on your profile. Keep listeners up to date between releases. |
-| **Discovery** | Search for artists, play their tracks and follow their updates in your feed. |
-| **Pulse** | Explore short vertical videos, discover the music behind a clip and save favorites. |
-| **Conversations** | Send messages, share files, record voice notes and start video calls. |
-| **Languages** | Use LESKOV in English, Estonian or Russian. |
+- **[Music](https://lesv.online/#music)** — Play tracks on the web or keep listening on Android with lock screen controls.
+- **[Pulse](https://lesv.online/pulse.php)** — Watch short videos, find the tracks behind them and save favorites.
+- **[Community](https://lesv.online/#people)** — Follow artists, share posts and keep in touch through messages, voice notes and video calls.
+
+**Open the site in** &nbsp; [English](https://lesv.online/index.php?home_lang_select=en) · [Eesti](https://lesv.online/index.php?home_lang_select=et) · [Русский](https://lesv.online/index.php?home_lang_select=ru)
 
 ## LESKOV for Android
 
-The [Android client](https://github.com/leskov-official/leskov-android) brings the web platform to Android 8.0 and above. Control playback from the lock screen, pick photos from your device and open a conversation directly from a notification.
-
-**Built with** &nbsp; Kotlin · Jetpack Compose · WebView · MediaSession · Firebase Cloud Messaging
+[Explore the source](https://github.com/leskov-official/leskov-android) for the Android 8.0+ app. Kotlin and Jetpack Compose power the native interface. WebView connects it to LESKOV, MediaSession handles playback controls and Firebase Cloud Messaging delivers notifications.
 
 [Install](https://lesv.online/install.php) &nbsp; · &nbsp; [Releases](https://github.com/leskov-official/leskov-android/releases) &nbsp; · &nbsp; [Verify an APK](https://github.com/leskov-official/leskov-android#release-verification) &nbsp; · &nbsp; [Build from source](https://github.com/leskov-official/leskov-android#developer-setup)
 
