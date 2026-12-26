@@ -7,7 +7,7 @@
   <p><strong>Язык сайта</strong><br>
   <a href="https://lesv.online/index.php?home_lang_select=en">English</a> &nbsp;·&nbsp; <a href="https://lesv.online/index.php?home_lang_select=et">Eesti</a> &nbsp;·&nbsp; <a href="https://lesv.online/index.php?home_lang_select=ru">Русский</a></p>
   <p><strong>Язык профиля</strong><br>
-  <a href="../README.md">English</a> &nbsp;·&nbsp; <a href="README_ET.md">Eesti</a> &nbsp;·&nbsp; Русский</p>
+  <a href="https://github.com/leskov-official">English</a> &nbsp;·&nbsp; <a href="README_ET.md">Eesti</a> &nbsp;·&nbsp; Русский</p>
 </div>
 
 ---
