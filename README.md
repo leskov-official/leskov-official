@@ -5,7 +5,7 @@
   <p>Igor Leskov · Artist &amp; developer · Kohtla-Järve, Estonia</p>
   <p><a href="https://lesv.online/"><strong>Explore LESKOV</strong></a> &nbsp;·&nbsp; <a href="https://lesv.online/#music">Listen to music</a> &nbsp;·&nbsp; <a href="https://lesv.online/pulse.php">Watch Pulse</a> &nbsp;·&nbsp; <a href="https://lesv.online/install.php">Get Android</a></p>
   <p><strong>Site language</strong><br>
-  <a href="https://lesv.online/index.php?home_lang_select=en">English</a> &nbsp;·&nbsp; <a href="https://lesv.online/index.php?home_lang_select=et">Eesti</a> &nbsp;·&nbsp; <a href="https://lesv.online/index.php?home_lang_select=ru">Русский</a></p>
+  <a href="https://lesv.online/index.php?home_lang_select=en">English</a> &nbsp;·&nbsp; <a href="https://lesv.online/index.php?home_lang_select=et">Estonian</a> &nbsp;·&nbsp; <a href="https://lesv.online/index.php?home_lang_select=ru">Russian</a></p>
   <p><strong>Profile language</strong><br>
   English &nbsp;·&nbsp; <a href="docs/README_ET.md">Estonian</a> &nbsp;·&nbsp; <a href="docs/README_RU.md">Russian</a></p>
 </div>
